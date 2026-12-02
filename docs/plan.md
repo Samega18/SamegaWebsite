@@ -77,3 +77,24 @@ asset novo.
 5. **Email mantido como `samuelmarquesssrpc@outlook.com`** (o do CV atual),
    corrigindo o typo do campo oculto do formulário.
    *Custo se errado:* se o email preferido for outro, é um `sed` em 5 pontos.
+
+## Correções do dono (2026-12-02, após a primeira versão)
+
+O currículo descreve o CDIC como um ecossistema e eu quebrei errado em
+itens irmãos; o dono corrigiu. Ajustes aplicados:
+
+- [x] **Carteiras Eclesiais é parte do CDIC**, não um projeto separado.
+      Os dois itens viraram um: "Ecossistema CDIC — Plataforma Nacional de
+      Dados", com o app citado na descrição junto de CDIC-BR, Hotsite e
+      Portal de Consultas.
+- [x] **CDIC e IBULL foram concluídos em 2026** — as datas saíram de
+      "2025 - ATUAL" para "2025 - 2026". Só o Máquina ISP segue em
+      andamento.
+- [x] **São 12+ agentes orquestrados**, não 4. Os quatro nomes do currículo
+      (Financeiro, Retenção, Comercial, Suporte) são as frentes que eles
+      cobrem, não a contagem. O contador do "Sobre mim" foi para "12+" e a
+      descrição do Máquina ISP passou a dizer "mais de 12 agentes
+      especialistas autônomos — cobrindo Financeiro, Retenção, Comercial e
+      Suporte".
+- [x] **"Projetos atuais" virou "Projetos recentes"** — com dois dos três
+      concluídos, o título anterior deixou de ser verdadeiro.
